@@ -1,0 +1,13 @@
+{
+  "manifest_version": 3,
+  "name": "Doctor of Credit Auto Load Comments",
+  "version": "1.0",
+  "description": "Automatically loads all comments on Doctor of Credit posts.",
+  "content_scripts": [
+    {
+      "matches": ["https://www.doctorofcredit.com/*"],
+      "js": ["content.js"],
+      "run_at": "document_idle"
+    }
+  ]
+}
